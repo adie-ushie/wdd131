@@ -1,0 +1,591 @@
+/* =========================================
+   EXPLORE CROSS RIVER
+   Professional tourism website stylesheet
+   Author: Adie G. Ushie
+========================================= */
+
+:root {
+    --forest-green: #245C3A;
+    --deep-green: #173D29;
+    --warm-cream: #F5F1E8;
+    --river-blue: #267A91;
+    --dark-gray: #292929;
+    --white: #FFFFFF;
+    --light-green: #E5EDE6;
+    --gold: #E5B85C;
+    --max-width: 1200px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--warm-cream);
+    color: var(--dark-gray);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    line-height: 1.75;
+}
+
+img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: var(--river-blue);
+    transition: color 0.25s ease, background 0.25s ease;
+}
+
+a:hover,
+a:focus {
+    color: var(--forest-green);
+}
+
+h1,
+h2,
+h3 {
+    color: var(--forest-green);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: clamp(2.3rem, 5vw, 3.8rem);
+    margin: 1rem 0;
+}
+
+h2 {
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    margin-top: 0;
+}
+
+h3 {
+    font-size: 1.45rem;
+}
+
+p {
+    margin-top: 0;
+}
+
+section {
+    margin-bottom: 4rem;
+}
+
+main {
+    width: min(92%, var(--max-width));
+    margin: 0 auto;
+    padding: 2.5rem 0 3rem;
+}
+
+/* HEADER */
+
+.site-header {
+    background: var(--deep-green);
+    color: var(--white);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+    position: relative;
+    z-index: 10;
+}
+
+.site-header .header-content {
+    width: min(92%, var(--max-width));
+    min-height: 85px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.logo,
+.site-logo {
+    color: var(--white);
+    font-family: Georgia, serif;
+    font-size: clamp(1.35rem, 2.5vw, 1.8rem);
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 0.3px;
+}
+
+.logo:hover,
+.logo:focus {
+    color: var(--gold);
+}
+
+/* NAVIGATION */
+
+#menu-toggle {
+    display: block;
+    padding: 0.65rem 1rem;
+    border: 1px solid var(--gold);
+    border-radius: 6px;
+    background: transparent;
+    color: var(--white);
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#menu-toggle:hover {
+    background: var(--river-blue);
+}
+
+#main-nav {
+    display: none;
+    width: 100%;
+}
+
+#main-nav.open {
+    display: block;
+}
+
+#main-nav ul,
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#main-nav a,
+nav a {
+    display: block;
+    padding: 0.8rem 1rem;
+    border-radius: 5px;
+    color: var(--white);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#main-nav a:hover,
+#main-nav a:focus {
+    background: var(--river-blue);
+    color: var(--white);
+}
+
+/* HERO SECTION */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    margin: 0 0 4rem;
+    border-radius: 16px;
+    background: var(--deep-green);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.16);
+}
+
+.hero img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.hero-content {
+    padding: 2rem;
+    background: var(--deep-green);
+    color: var(--white);
+}
+
+.hero h1,
+.hero h2,
+.hero p {
+    color: var(--white);
+}
+
+.hero h1 {
+    font-size: clamp(2.1rem, 5vw, 3.5rem);
+    margin-top: 0;
+}
+
+.hero p {
+    font-size: 1.1rem;
+}
+
+.hero a,
+.button {
+    display: inline-block;
+    margin-top: 0.8rem;
+    padding: 0.9rem 1.5rem;
+    border: 2px solid var(--gold);
+    border-radius: 7px;
+    background: var(--river-blue);
+    color: var(--white);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.hero a:hover,
+.button:hover,
+.hero a:focus,
+.button:focus {
+    background: var(--gold);
+    color: var(--deep-green);
+}
+
+/* INTRODUCTION */
+
+.intro {
+    padding: 2rem;
+    border-left: 6px solid var(--river-blue);
+    border-radius: 10px;
+    background: var(--light-green);
+}
+
+.intro h2 {
+    margin-bottom: 1rem;
+}
+
+/* SECTION HEADINGS */
+
+main > section > h2 {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+main > section > h2::after {
+    display: block;
+    width: 65px;
+    height: 4px;
+    margin-top: 0.6rem;
+    border-radius: 5px;
+    background: var(--gold);
+    content: "";
+}
+
+/* DESTINATION CARDS */
+
+.attractions,
+.attractions-grid,
+.featured-attractions {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+.attraction-card,
+.attractions article,
+.featured-attractions article {
+    overflow: hidden;
+    border: 1px solid #DDD8CC;
+    border-radius: 13px;
+    background: var(--white);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.attraction-card:hover,
+.attractions article:hover,
+.featured-attractions article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.14);
+}
+
+.attraction-card img,
+.attractions article img,
+.featured-attractions article img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.attraction-card h2,
+.attraction-card h3,
+.attractions article h2,
+.attractions article h3,
+.featured-attractions article h2,
+.featured-attractions article h3 {
+    margin: 1.2rem 1.2rem 0.5rem;
+    font-size: 1.4rem;
+}
+
+.attraction-card p,
+.attractions article p,
+.featured-attractions article p {
+    margin: 0 1.2rem 1rem;
+    font-size: 1rem;
+}
+
+.attraction-card a,
+.attractions article a,
+.featured-attractions article a {
+    display: inline-block;
+    margin: 0 1.2rem 1.4rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.attraction-card a:hover,
+.attractions article a:hover,
+.featured-attractions article a:hover {
+    text-decoration: underline;
+}
+
+/* VISITOR INFORMATION */
+
+.visitor-info,
+.visitor-section {
+    padding: 2rem;
+    border-radius: 12px;
+    background: var(--light-green);
+}
+
+.visitor-info ul,
+.visitor-section ul {
+    padding-left: 1.5rem;
+}
+
+/* SEARCH */
+
+#destination-search {
+    width: 100%;
+    max-width: 600px;
+    padding: 1rem;
+    border: 2px solid #A6B8AA;
+    border-radius: 8px;
+    background: var(--white);
+    font: inherit;
+}
+
+#destination-search:focus {
+    border-color: var(--river-blue);
+    outline: 3px solid rgba(38, 122, 145, 0.2);
+}
+
+#search-message {
+    color: var(--forest-green);
+    font-weight: bold;
+}
+
+/* FORMS */
+
+form {
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 2rem;
+    border: 1px solid #DDD8CC;
+    border-radius: 12px;
+    background: var(--white);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+}
+
+label {
+    display: block;
+    margin: 1.2rem 0 0.5rem;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 0.9rem;
+    border: 1px solid #777;
+    border-radius: 6px;
+    background: var(--white);
+    color: var(--dark-gray);
+    font: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 3px solid rgba(38, 122, 145, 0.3);
+    border-color: var(--river-blue);
+}
+
+textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    width: auto;
+    margin-right: 0.5rem;
+}
+
+button,
+input[type="submit"] {
+    margin-top: 1.2rem;
+    padding: 0.85rem 1.5rem;
+    border: none;
+    border-radius: 7px;
+    background: var(--forest-green);
+    color: var(--white);
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background: var(--river-blue);
+}
+
+/* REFERENCES */
+
+main ol {
+    padding-left: 1.8rem;
+}
+
+main ol li {
+    margin-bottom: 1rem;
+}
+
+main ol a {
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+.site-footer,
+footer {
+    padding: 2.5rem 1rem;
+    background: var(--deep-green);
+    color: var(--white);
+    text-align: center;
+}
+
+.site-footer p,
+footer p {
+    margin: 0.5rem 0;
+    font-size: 0.95rem;
+}
+
+.site-footer a,
+footer a {
+    color: var(--gold);
+    font-weight: bold;
+}
+
+.site-footer a:hover,
+footer a:hover {
+    color: var(--white);
+}
+
+/* ACCESSIBILITY */
+
+:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 3px;
+}
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 1rem;
+    z-index: 1000;
+    padding: 0.8rem;
+    background: var(--white);
+    color: var(--dark-gray);
+}
+
+.skip-link:focus {
+    top: 1rem;
+}
+
+/* TABLET AND DESKTOP */
+
+@media screen and (min-width: 700px) {
+    #menu-toggle {
+        display: none;
+    }
+
+    #main-nav {
+        display: block;
+        width: auto;
+    }
+
+    #main-nav ul,
+    nav ul {
+        display: flex;
+        align-items: center;
+        gap: 0.4rem;
+    }
+
+    #main-nav a {
+        padding: 0.7rem 1rem;
+    }
+
+    .hero {
+        display: grid;
+        grid-template-columns: 1.15fr 1fr;
+        align-items: stretch;
+    }
+
+    .hero img {
+        height: 100%;
+        min-height: 420px;
+    }
+
+    .hero-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 2.5rem;
+    }
+
+    .attractions,
+    .attractions-grid,
+    .featured-attractions {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (min-width: 1000px) {
+    .attractions,
+    .attractions-grid,
+    .featured-attractions {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    main {
+        padding-top: 3rem;
+    }
+}
+
+/* SMALL MOBILE SCREENS */
+
+@media screen and (max-width: 400px) {
+    body {
+        font-size: 16px;
+    }
+
+    main {
+        width: 94%;
+        padding-top: 1.5rem;
+    }
+
+    .hero-content,
+    .intro,
+    .visitor-info {
+        padding: 1.3rem;
+    }
+
+    form {
+        padding: 1.2rem;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+    }
+}

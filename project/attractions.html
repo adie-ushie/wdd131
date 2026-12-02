@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the natural attractions of Cross River State, Nigeria, including Obudu Mountain Resort, Agbokim Waterfalls, Kwa Falls and Cross River National Park.">
+    <meta name="author" content="Adie G. Ushie">
+    <title>Attractions | Explore Cross River</title>
+    <link rel="stylesheet" href="styles/project.css">
+    <script src="scripts/project.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-content">
+            <a class="logo" href="index.html">🌿 Explore Cross River</a>
+            <button id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">☰ Menu</button>
+            <nav id="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="attractions.html">Attractions</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1>Explore Cross River Attractions</h1>
+        <p>
+            Cross River State offers beautiful natural environments,
+            waterfalls, mountains and protected rainforest. Explore
+            these destinations and discover what makes the state special.
+        </p>
+
+        <section aria-labelledby="search-heading">
+            <h2 id="search-heading">Find an Attraction</h2>
+            <label for="destination-search">Search by name, location or category</label>
+            <input type="search" id="destination-search" placeholder="For example, waterfalls">
+            <p id="search-message" aria-live="polite">Showing all destinations.</p>
+        </section>
+
+        <section id="destination-list" class="attractions-grid" aria-label="Cross River destinations">
+            <article class="attraction-card" id="obudu">
+                <img src="images/obudu.jpg" alt="Mountain scenery at Obudu Mountain Resort" width="600" height="400" loading="lazy">
+                <h2>Obudu Mountain Resort</h2>
+                <p><strong>Location:</strong> Obanliku, Cross River State</p>
+                <p>Obudu Mountain Resort is known for its mountain scenery, cool climate and beautiful natural surroundings.</p>
+            </article>
+
+            <article class="attraction-card" id="agbokim">
+                <img src="images/agbokim.jpg" alt="Water cascading down Agbokim Waterfalls" width="600" height="400" loading="lazy">
+                <h2>Agbokim Waterfalls</h2>
+                <p><strong>Location:</strong> Etung, Cross River State</p>
+                <p>Agbokim Waterfalls is a scenic natural attraction surrounded by green vegetation near the Nigeria-Cameroon border.</p>
+            </article>
+
+            <article class="attraction-card" id="kwa">
+                <img src="images/kwa-falls.jpg" alt="Natural scenery at Kwa Falls" width="600" height="400" loading="lazy">
+                <h2>Kwa Falls</h2>
+                <p><strong>Location:</strong> Akamkpa, Cross River State</p>
+                <p>Kwa Falls is a beautiful waterfall attraction surrounded by a natural forest environment.</p>
+            </article>
+
+            <article class="attraction-card" id="national-park">
+                <img src="images/cross-river-national-park.jpg" alt="Tropical rainforest in Cross River National Park" width="600" height="400" loading="lazy">
+                <h2>Cross River National Park</h2>
+                <p><strong>Location:</strong> Cross River State</p>
+                <p>Cross River National Park protects important rainforest habitats and supports a rich variety of wildlife and plant life.</p>
+            </article>
+        </section>
+
+        <section class="visitor-info">
+            <h2>Responsible Tourism</h2>
+            <p>
+                Help protect these places by disposing of waste properly,
+                respecting wildlife, following local guidance and leaving
+                natural areas as you found them.
+            </p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="currentyear"></span> Explore Cross River | Adie G. Ushie</p>
+        <p><a href="references.html">References and Image Sources</a></p>
+        <p>Last Modified: <span id="lastModified"></span></p>
+    </footer>
+</body>
+</html>
